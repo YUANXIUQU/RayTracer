@@ -1,0 +1,6 @@
+﻿  Ray Tracer.cpp
+  Sphere.cpp
+C:\Users\29037\Desktop\rayTracer\GCP_Raytracer_Framework\Sphere.cpp(14,10): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\29037\Desktop\rayTracer\GCP_Raytracer_Framework\Sphere.cpp(76,19): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  Generating Code...
+  GCP_Raytracer_Framework.vcxproj -> C:\Users\29037\Desktop\rayTracer\x64\Debug\GCP_Raytracer_Framework.exe
